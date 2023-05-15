@@ -6,7 +6,7 @@ Welcome to the aws_lco Wiki!
 * it's not dependent on subnet bcz you know pvt route get associated with multiple subnets and then they become pvt, bcz in that table there is no entry for igw(internet gateway).
 * above all things are told bcz we have a single pvt route table for all subnets but we could have a separate route table for each az's subnet whether it may be public or prvt. see lco vpc video 7.
 Note:
-*igw is created and associated with vpc.
+*igw is created and associated with vpc and then added to all or one public route table.
 Imp:
 * we should have created public and pvt security group as well.
 
